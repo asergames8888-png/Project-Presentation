@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aser Adel Gamal Eldin | Research Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated Background Glows -->
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo">
+        <span class="logo-badge">AA</span>
+        <span>Aser Adel</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">Overview</a>
+        <a href="#contact" class="nav-cta">Info</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <div class="pill-badge">
+          <span class="dot"></span>
+          Academic Research Showcase • 2026
+        </div>
+        <h1>
+          Hello, I'm <span class="gradient-text">Aser Adel Gamal Eldin</span>
+        </h1>
+        <p class="hero-subtitle">
+          A curated showcase of four multidisciplinary research projects exploring
+          <strong>language &amp; media</strong>, <strong>sustainable school design</strong>,
+          <strong>modern history</strong>, and <strong>AI filter bubbles</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="#about" class="btn btn-secondary">View Summary</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Research Projects</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">2</span>
+            <span class="stat-label">Languages (AR / EN)</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">14+</span>
+            <span class="stat-label">Cited Sources</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="visual-card glass">
+          <div class="vc-header">
+            <span class="vc-dot red"></span>
+            <span class="vc-dot yellow"></span>
+            <span class="vc-dot green"></span>
+            <span class="vc-title">portfolio_index.json</span>
+          </div>
+          <div class="vc-body">
+            <div class="mini-topic t-amber">
+              <span class="mt-icon">🗣️</span>
+              <div>
+                <h4>Arabic Project</h4>
+                <p>Colloquial vs. Standard Arabic in Ads</p>
+              </div>
+            </div>
+            <div class="mini-topic t-emerald">
+              <span class="mt-icon">🌳</span>
+              <div>
+                <h4>English Project</h4>
+                <p>Trees vs. Shade Structures in Egypt</p>
+              </div>
+            </div>
+            <div class="mini-topic t-rose">
+              <span class="mt-icon">🏛️</span>
+              <div>
+                <h4>History Project</h4>
+                <p>1956 Tripartite Aggression &amp; Diplomacy</p>
+              </div>
+            </div>
+            <div class="mini-topic t-cyan">
+              <span class="mt-icon">🤖</span>
+              <div>
+                <h4>Programming Project</h4>
+                <p>AI Algorithms &amp; Filter Bubbles</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Work</span>
+        <h2>Featured Research Projects</h2>
+        <p>Filter by subject or click any project card to read the full research, comparison table, and original PDF.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="arabic">Arabic</button>
+        <button class="filter-btn" data-filter="english">English</button>
+        <button class="filter-btn" data-filter="history">History</button>
+        <button class="filter-btn" data-filter="programming">Programming</button>
+      </div>
+
+      <!-- Cards Grid -->
+      <div class="projects-grid">
+        <!-- Arabic Card -->
+        <article class="project-card glass" data-category="arabic" data-accent="amber">
+          <div class="card-top">
+            <span class="subject-badge badge-amber">Arabic • اللغة العربية</span>
+            <span class="lang-tag">RTL</span>
+          </div>
+          <h3 class="ar-title" dir="rtl">أثر الاعتماد على الإعلانات العامية في زيادة الأخطاء اللغوية وتراجع الفصحى</h3>
+          <p class="card-desc">
+            Analyzes how excessive colloquial and hybrid language in Egyptian TV and digital ads impacts pronunciation, writing quality, and the decline of Modern Standard Arabic among youth.
+          </p>
+          <div class="card-tags">
+            <span>Media &amp; Language</span>
+            <span>Azhar Study 2023</span>
+            <span>Comparison Table</span>
+          </div>
+          <button class="btn-card open-modal" data-project="arabic">
+            Read Full Research <span>→</span>
+          </button>
+        </article>
+
+        <!-- English Card -->
+        <article class="project-card glass" data-category="english" data-accent="emerald">
+          <div class="card-top">
+            <span class="subject-badge badge-emerald">English • Sustainability</span>
+            <span class="lang-tag">EN</span>
+          </div>
+          <h3>Trees vs. Shade Structures: Costs &amp; Upkeep in Egyptian Schools</h3>
+          <p class="card-desc">
+            Compares upfront costs, maintenance, lifespan, and cooling efficiency of natural shade (trees) versus built shade structures (canopies/pergolas) for hot Egyptian school courtyards.
+          </p>
+          <div class="card-tags">
+            <span>Green Design</span>
+            <span>Cost Analysis</span>
+            <span>Egyptian Case Studies</span>
+          </div>
+          <button class="btn-card open-modal" data-project="english">
+            Read Full Research <span>→</span>
+          </button>
+        </article>
+
+        <!-- History Card -->
+        <article class="project-card glass" data-category="history" data-accent="rose">
+          <div class="card-top">
+            <span class="subject-badge badge-rose">History • التاريخ</span>
+            <span class="lang-tag">RTL</span>
+          </div>
+          <h3 class="ar-title" dir="rtl">أثر التوازنات الدولية في انسحاب العدوان الثلاثي (1956)</h3>
+          <p class="card-desc">
+            Evaluates the decisive role of US financial pressure, the Soviet ultimatum, and UN resolutions alongside Egyptian popular resistance in ending the 1956 Tripartite Aggression.
+          </p>
+          <div class="card-tags">
+            <span>1956 Suez Crisis</span>
+            <span>Cold War</span>
+            <span>UN Resolutions</span>
+          </div>
+          <button class="btn-card open-modal" data-project="history">
+            Read Full Research <span>→</span>
+          </button>
+        </article>
+
+        <!-- Programming Card -->
+        <article class="project-card glass" data-category="programming" data-accent="cyan">
+          <div class="card-top">
+            <span class="subject-badge badge-cyan">Programming • البرمجة</span>
+            <span class="lang-tag">RTL</span>
+          </div>
+          <h3 class="ar-title" dir="rtl">مفهوم «فقاعة التصفية» (Filter Bubble) وتأثيرها على التنوع الفكري</h3>
+          <p class="card-desc">
+            Explores how AI recommendation algorithms create invisible filter bubbles, reinforce confirmation bias, deepen polarization, and reduce intellectual diversity online.
+          </p>
+          <div class="card-tags">
+            <span>AI Algorithms</span>
+            <span>Filter Bubble</span>
+            <span>Echo Chambers</span>
+          </div>
+          <button class="btn-card open-modal" data-project="programming">
+            Read Full Research <span>→</span>
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Overview Section -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="about-card glass">
+        <div class="about-text">
+          <span class="section-tag">About This Portfolio</span>
+          <h2>Organized, Bilingual &amp; Research-Driven</h2>
+          <p>
+            Every project in this portfolio is structured with a clear <strong>Introduction</strong>,
+            in-depth <strong>Body Analysis</strong>, side-by-side <strong>Comparison Table</strong>,
+            evidence-based <strong>Conclusion</strong>, <strong>References</strong>, and an embedded <strong>Original PDF</strong> viewer.
+          </p>
+        </div>
+        <div class="about-highlights">
+          <div class="hl-item">
+            <span class="hl-num">01</span>
+            <span>Structured Problem-to-Solution Flow</span>
+          </div>
+          <div class="hl-item">
+            <span class="hl-num">02</span>
+            <span>Seamless Arabic (RTL) &amp; English (LTR) Support</span>
+          </div>
+          <div class="hl-item">
+            <span class="hl-num">03</span>
+            <span>Interactive Reading Modal &amp; Original PDF Viewer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="logo-badge small">AA</span>
+        <span><strong>Aser Adel Gamal Eldin</strong> — Student Research Portfolio (2026)</span>
+      </div>
+      <p class="footer-note">Built with HTML5, CSS3 &amp; Vanilla JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <div class="modal-container glass" role="dialog" aria-modal="true">
+      <button class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
+      <div class="modal-tabs">
+        <button type="button" class="tab-btn active" id="tabText">Formatted Text</button>
+        <button type="button" class="tab-btn" id="tabPdf">Original PDF</button>
+        <a id="pdfExternalLink" class="tab-link" target="_blank" rel="noopener">Open PDF ↗</a>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+      <div id="modalPdfView" class="modal-pdf-view" hidden>
+        <iframe id="pdfFrame" title="Project PDF Viewer" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
